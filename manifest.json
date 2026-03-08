@@ -1,0 +1,6 @@
+{
+  "id": "dependencies",
+  "name": "Dependencies",
+  "version": "1.0.0",
+  "description": "View outdated packages (npm outdated / composer outdated) and run audit. Copy upgrade command or open in terminal."
+}
